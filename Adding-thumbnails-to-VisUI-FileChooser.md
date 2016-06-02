@@ -1,0 +1,1 @@
+Adding thumbnails to VisUI FileChooser WIP
