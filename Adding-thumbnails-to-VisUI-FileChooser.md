@@ -35,3 +35,5 @@ if (WindowsFileChooserIconProvider.isPlatformSupported()) {
 	chooser.setIconProvider(new ImgScalrFileChooserIconProvider(chooser));
 }
 ```
+
+Note that you should call `dispose()` on IconProvider when your application is shutting down. This will stop thumbnail generation (if it was running) and allow application to terminate much faster.
