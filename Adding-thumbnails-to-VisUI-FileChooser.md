@@ -3,8 +3,8 @@
 #### WindowsFileChooserIconProvider
 Very fast, very small memory footprint, properly supports all images types. Works on Windows Vista and newer. Requires inlcuding following libraries:
 ```groovy
-compile "com.kotcrab.vne:vne-runtime:0.0.1"
-compile "com.kotcrab.vne:vne-win-thumbnails:0.0.1"
+compile "com.kotcrab.vne:vne-runtime:1.0.0"
+compile "com.kotcrab.vne:vne-win-thumbnails:1.0.0"
 ```
 
 Before creating check if platform is supported:
